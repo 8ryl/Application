@@ -1,0 +1,148 @@
+# SpookyWoe — Legal Documents
+
+**Application:** Spooky Utilities
+**Developer:** pryle
+**Effective date:** December 10, 2026  
+**Last updated:** December 10, 2026
+
+---
+
+# Terms of Service
+
+## 1. Acceptance of Terms
+
+By using or interacting with the Bubble Gum Palace Discord Bot ("the Bot"), you agree to these Terms of Service. If you do not agree, you should stop using the Bot.
+
+## 2. Description of the Service
+
+Bubble Gum Palace is a Discord application designed to provide functionality within Discord servers.
+
+The Bot's current functionality includes responding to the `!ping` command with latency information.
+
+Features may be changed, added, or removed over time.
+
+## 3. Acceptable Use
+
+When using the Bot, you agree not to:
+
+- Abuse, exploit, or intentionally disrupt the Bot.
+- Attempt to interfere with its operation or security.
+- Use the Bot for unlawful activities.
+- Use the Bot in a way that violates Discord's Terms of Service or Community Guidelines.
+
+## 4. Availability
+
+The Bot is provided on an availability basis. We do not guarantee uninterrupted operation, continuous availability, or error-free functionality.
+
+The Bot may be temporarily unavailable due to maintenance, technical issues, or circumstances outside our control.
+
+## 5. Termination
+
+The developer reserves the right to restrict or discontinue access to the Bot if necessary, including in response to misuse or technical issues.
+
+Server administrators may remove the Bot from their servers at any time.
+
+## 6. Third-Party Services
+
+The Bot operates through Discord and is subject to Discord's applicable Terms of Service, Developer Terms of Service, and policies.
+
+Discord is an independent third-party platform and is not responsible for the operation of this Bot.
+
+## 7. Changes to These Terms
+
+These Terms may be updated when the Bot's functionality or operating practices change. Updated versions will be published on this webpage.
+
+## 8. Contact
+
+For questions regarding these Terms, contact:
+
+**Developer:** [Your developer name]  
+**Contact email:** [Your contact email]
+
+---
+
+# Privacy Policy
+
+## 1. Introduction
+
+This Privacy Policy explains how Bubble Gum Palace collects, accesses, processes, and handles information when users interact with the Bot.
+
+We aim to collect and process only information necessary for the Bot's functionality.
+
+## 2. Information We Process
+
+When the Bot receives a Discord message event, Discord provides message-related information to the application.
+
+The current version of the Bot uses:
+
+- Message content, to identify the `!ping` command.
+- Message timestamp, to calculate message latency.
+- Discord connection information, to calculate API latency.
+
+Discord may also transmit additional event information because the current application requests all Gateway Intents. The current code does not intentionally use that additional information.
+
+## 3. How Information Is Used
+
+The information described above is used to:
+
+- Recognize the `!ping` command.
+- Calculate message latency.
+- Generate and send the appropriate response.
+
+The Bot does not currently use message content for advertising, profiling, or AI training.
+
+## 4. Data Storage and Retention
+
+The current Bot implementation does not contain a database or persistent storage system for Discord messages or user information.
+
+Message information is processed in memory to handle the command. We do not intentionally maintain a permanent database of message contents.
+
+The hosting computer or hosting provider may maintain operational logs independently of the Bot. Their retention practices depend on the hosting environment.
+
+## 5. Information Sharing
+
+We do not sell personal information or share Discord user information with advertisers.
+
+The Bot communicates with Discord's services to receive events and send responses. Discord processes information under its own Privacy Policy.
+
+If additional third-party services are introduced, this Privacy Policy will be updated accordingly.
+
+## 6. Data Security
+
+Reasonable measures should be taken to protect the Bot's credentials and operational environment.
+
+Bot tokens and other authentication credentials must be kept private and must not be published or shared.
+
+No method of electronic transmission or storage can be guaranteed to be completely secure.
+
+## 7. Data Deletion Requests
+
+If you have questions about information associated with your use of the Bot, or wish to request deletion of information held by the developer, contact us using the details below.
+
+We will review requests and take appropriate action where applicable.
+
+The current Bot implementation does not maintain a persistent user-data database.
+
+## 8. Children's Privacy
+
+The Bot is intended for general Discord server use. It is not designed to collect personal information directly from children.
+
+Users must comply with Discord's minimum age requirements and applicable laws.
+
+## 9. Changes to This Privacy Policy
+
+This Privacy Policy may be updated to reflect changes to the Bot's functionality, data processing, or applicable requirements.
+
+The latest version will always be published on this webpage.
+
+## 10. Contact Information
+
+For privacy questions or data-related requests, contact:
+
+**Developer:** [Your developer name]  
+**Contact email:** [Your contact email]
+
+---
+
+**End of Legal Documents**
+
